@@ -1,14 +1,14 @@
 {
-  "version": "2026.11.07.1550",
-  "file": "PDF-Lab-Mac-Update-2026.11.07.1550.zip",
-  "url": "https://github.com/TaousSalim/PDF-Lab/releases/download/mac-2026.11.07.1550/PDF-Lab-Mac-Update-2026.11.07.1550.zip",
-  "size": 131105177,
-  "sha256": "fb5298b57bd7772a3a3ecb3e9252db5e3aa0a2a0a9d80e884695961e02ef2200",
-  "sig": "ccuKbJJQVyVTerWwkV2kY+zDAQPQgAIJ2JfLXrKKK7gVb81q7YeofESYfdK8AplJZT8sHPtkHcp8uocfvAxYAw==",
+  "version": "2026.12.19.2021",
+  "file": "PDF-Lab-Mac-Update-2026.12.19.2021.zip",
+  "url": "https://github.com/TaousSalim/PDF-Lab/releases/download/mac-2026.12.19.2021/PDF-Lab-Mac-Update-2026.12.19.2021.zip",
+  "size": 131106539,
+  "sha256": "b2fcec7ec94e1b6152dfbe8468e205f39b827b7deb90ff9f7926cfa9fdcc305c",
+  "sig": "TpSd76Lseo8G8uVOpYbT2b47kdkIuEfQ6ISJJAaUK3mAMJAeeXciONmw7nmQ+6hs3rvRG0UHKc+sgsBHyJI5Bg==",
   "shell": 1,
   "notes": {
-    "fr": "Nouvel outil : Déverrouiller PDF. Retire le mot de passe et les restrictions de vos PDF, pour les ouvrir, imprimer, copier et modifier librement.",
-    "en": "New tool: Unlock PDF. Removes the password and the restrictions of your PDFs, so you can open, print, copy and change them freely.",
-    "de": "Neues Werkzeug: PDF entsperren. Entfernt das Passwort und die Einschränkungen Ihrer PDFs, damit Sie sie frei öffnen, drucken, kopieren und ändern können."
+    "fr": "Scanner en PDF : les ombres d'un téléphone ou d'autres objets (même jaunâtres) sont maintenant retirées avec le rendu Couleur ; les cases noires, les tampons et l'encre de couleur restent intacts.",
+    "en": "Scan to PDF: shadows of a phone or other objects (also yellowish ones) are now removed in the Color look; black boxes, stamps and coloured ink stay as they are.",
+    "de": "Scan zu PDF: Schatten von Handy oder anderen Gegenständen (auch gelbliche) werden im Farbmodus jetzt entfernt; schwarze Kästen, Stempel und farbige Tinte bleiben erhalten."
   }
 }
