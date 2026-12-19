@@ -1,11 +1,11 @@
 {
-  "version": "2026.11.07.1550",
-  "file": "PDF-Lab-Setup-2026.11.07.1550.exe",
-  "size": 56765121,
-  "sha256": "3c2170127bad8dafb379c21bca143cfc02bde700231c19b6a903d8eac5bd68cc",
-  "sig": "6BjcCU/wgDDjrgNBjZQ7Ts0r5k+pRYVjnHmT5p87jQySpqWJ2nlOHrvsTb65BJotwbtf+k8SzIKAL7WtkjxFBw==",
+  "version": "2026.12.19.2021",
+  "file": "PDF-Lab-Setup-2026.12.19.2021.exe",
+  "size": 56759041,
+  "sha256": "b007716c61dd7d7fc11fa5991a3f25f37263a56f637220c3836fef0fbc21970a",
+  "sig": "cf2x0zjoy38g2LUzuxpIWrKf/9m36lYPz9I7dd5rDlayYf+5d5BCCRF8qJ480aIjuPRMTcsdzqCyYRkvyCdFAg==",
   "notes": {
-    "fr": "Nouvel outil : Déverrouiller PDF. Retire le mot de passe et les restrictions de vos PDF, pour les ouvrir, imprimer, copier et modifier librement.",
-    "en": "New tool: Unlock PDF. Removes the password and the restrictions of your PDFs, so you can open, print, copy and change them freely."
+    "fr": "Scanner en PDF : les ombres d'un téléphone ou d'autres objets (même jaunâtres) sont maintenant retirées avec le rendu Couleur ; les cases noires, les tampons et l'encre de couleur restent intacts.",
+    "en": "Scan to PDF: shadows of a phone or other objects (also yellowish ones) are now removed in the Color look; black boxes, stamps and coloured ink stay as they are."
   }
 }
