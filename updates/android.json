@@ -1,0 +1,12 @@
+{
+  "version": "1.8",
+  "file": "PDF-Lab-Android-1.8.apk",
+  "size": 56113683,
+  "sha256": "5209e7ac24332d00f1187b4342db7a45724e316cc2b1e91b15d4d0d780b493df",
+  "sig": "s+vWxCD3DrG55Vd7ycOO6i+5YONQbIHERPSCI5jlsdOl4UuUUzai/jhFEJblYgH+CusptpgyFMHl7Xem2qkCBg==",
+  "notes": {
+    "en": "PDF Lab now tells you here when a new version is ready, and downloads it for you.",
+    "fr": "PDF Lab vous prévient désormais ici quand une nouvelle version est prête, et la télécharge pour vous.",
+    "de": "PDF Lab sagt dir jetzt hier, wenn eine neue Version bereit ist, und lädt sie für dich herunter."
+  }
+}
