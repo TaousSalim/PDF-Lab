@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.19.2021",
-  "file": "PDF-Lab-Setup-2026.12.19.2021.exe",
-  "size": 56759041,
-  "sha256": "b007716c61dd7d7fc11fa5991a3f25f37263a56f637220c3836fef0fbc21970a",
-  "sig": "cf2x0zjoy38g2LUzuxpIWrKf/9m36lYPz9I7dd5rDlayYf+5d5BCCRF8qJ480aIjuPRMTcsdzqCyYRkvyCdFAg==",
+  "version": "2026.12.21.2058",
+  "file": "PDF-Lab-Setup-2026.12.21.2058.exe",
+  "size": 56778516,
+  "sha256": "f3e1cae19c9de5a01d7862b207f4af3382bc6d5c5defcb52b7350b7b8457a0d3",
+  "sig": "pz8cnaZqjvniM+cvQXcsz/+iMdwZg4b3syalr9pXYhnLZyAzF57kIn9THgcCBhZUL5dO7g/jDFwM86pimPA3CQ==",
   "notes": {
-    "fr": "Scanner en PDF : les ombres d'un téléphone ou d'autres objets (même jaunâtres) sont maintenant retirées avec le rendu Couleur ; les cases noires, les tampons et l'encre de couleur restent intacts.",
-    "en": "Scan to PDF: shadows of a phone or other objects (also yellowish ones) are now removed in the Color look; black boxes, stamps and coloured ink stay as they are."
+    "fr": "Nouvel outil : ePub en PDF. Transformez vos livres numériques en PDF avec leur couverture, leurs chapitres, leurs images et leurs signets.",
+    "en": "New tool: ePub to PDF. Turn e-books into PDFs with their cover, chapters, pictures and bookmarks."
   }
 }
