@@ -1,14 +1,14 @@
 {
-  "version": "2026.12.19.2021",
-  "file": "PDF-Lab-Mac-Update-2026.12.19.2021.zip",
-  "url": "https://github.com/TaousSalim/PDF-Lab/releases/download/mac-2026.12.19.2021/PDF-Lab-Mac-Update-2026.12.19.2021.zip",
-  "size": 131106539,
-  "sha256": "b2fcec7ec94e1b6152dfbe8468e205f39b827b7deb90ff9f7926cfa9fdcc305c",
-  "sig": "TpSd76Lseo8G8uVOpYbT2b47kdkIuEfQ6ISJJAaUK3mAMJAeeXciONmw7nmQ+6hs3rvRG0UHKc+sgsBHyJI5Bg==",
+  "version": "2026.12.21.2058",
+  "file": "PDF-Lab-Mac-Update-2026.12.21.2058.zip",
+  "url": "https://github.com/TaousSalim/PDF-Lab/releases/download/mac-2026.12.21.2058/PDF-Lab-Mac-Update-2026.12.21.2058.zip",
+  "size": 131123549,
+  "sha256": "0d9c43b10775c1c5849ae0955a6c3b32e620533b24cd522c9b586c144173825e",
+  "sig": "HiQhUK7GMMXabSulsLxzaRcmaBbdeXgSo/bQevTwN+6ZCHjDuyaM33r37/45vQg0iDffEbsK9oghlMDWp1w8Ag==",
   "shell": 1,
   "notes": {
-    "fr": "Scanner en PDF : les ombres d'un téléphone ou d'autres objets (même jaunâtres) sont maintenant retirées avec le rendu Couleur ; les cases noires, les tampons et l'encre de couleur restent intacts.",
-    "en": "Scan to PDF: shadows of a phone or other objects (also yellowish ones) are now removed in the Color look; black boxes, stamps and coloured ink stay as they are.",
-    "de": "Scan zu PDF: Schatten von Handy oder anderen Gegenständen (auch gelbliche) werden im Farbmodus jetzt entfernt; schwarze Kästen, Stempel und farbige Tinte bleiben erhalten."
+    "fr": "Nouvel outil : ePub en PDF. Transformez vos livres numériques en PDF avec leur couverture, leurs chapitres, leurs images et leurs signets.",
+    "en": "New tool: ePub to PDF. Turn e-books into PDFs with their cover, chapters, pictures and bookmarks.",
+    "de": "Neues Werkzeug: ePub in PDF. Mache aus E-Books PDFs mit Titelbild, Kapiteln, Bildern und Lesezeichen."
   }
 }
